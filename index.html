@@ -9,6 +9,7 @@
 </head>
 <body>
 
+    <!-- NAVBAR -->
     <nav>
         <div class="logo">Nature's Whisper</div>
         <ul class="nav-links">
@@ -16,8 +17,18 @@
             <li><a href="#gallery">Galeri</a></li>
             <li><a href="#about">Tentang</a></li>
         </ul>
+
+        <!-- Theme Switch -->
+        <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox">
+                <input type="checkbox" id="checkbox">
+                <div class="slider round"></div>
+            </label>
+            <small>Mode Gelap</small>
+        </div>
     </nav>
 
+    <!-- HERO SECTION -->
     <header id="home" class="hero">
         <div class="hero-content">
             <h1>Jelajahi Keajaiban Dunia</h1>
@@ -26,25 +37,31 @@
         </div>
     </header>
 
+    <!-- GALLERY -->
     <section id="gallery" class="gallery">
         <h2>Galeri Keindahan</h2>
         <div class="grid-container">
             <div class="card">
-                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Pegunungan">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+                     alt="Pegunungan" class="gallery-img">
                 <div class="card-info">
                     <h3>Puncak Abadi</h3>
                     <p>Kemegahan pegunungan yang menyentuh awan.</p>
                 </div>
             </div>
+
             <div class="card">
-                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="Hutan">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80"
+                     alt="Hutan" class="gallery-img">
                 <div class="card-info">
                     <h3>Hutan Rimbun</h3>
                     <p>Paru-paru dunia yang memberikan kehidupan.</p>
                 </div>
             </div>
+
             <div class="card">
-                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Pantai">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+                     alt="Pantai" class="gallery-img">
                 <div class="card-info">
                     <h3>Pesisir Tenang</h3>
                     <p>Suara ombak yang menenangkan jiwa.</p>
@@ -53,10 +70,20 @@
         </div>
     </section>
 
+    <!-- FOOTER -->
     <footer>
         <p>&copy; 2026 Nature's Whisper. Dibuat dengan penuh ketenangan.</p>
     </footer>
 
+    <!-- IMAGE MODAL -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="img01">
+        <div id="caption"></div>
+    </div>
+
+    <!-- SCRIPT -->
     <script src="script.js"></script>
+
 </body>
 </html>
